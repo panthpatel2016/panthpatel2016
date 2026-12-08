@@ -6,10 +6,9 @@ I am a Mechatronics Engineering + Astrophysics student at the University of Wate
 ## Skills
 | **Domain**               | **Technologies & Tools**                       |
 |--------------------------|------------------------------------------------|
-| Embedded Systems         | STM32, RM46, MSP430, RPi, HIL, FreeRTOS, Petalinux    |
-| Communication Protocols  | SPI, CAN, I2C, UART, HTTP, TCP, ZMQ               |
-| Robotics & Control       | ROS2, State Esitmation, PRM, Path Planning, PID|
-| Software                 | C, C++, Python, VHDL, Verilog, MATLAB                  |
+| Embedded Systems         | I2C, SPI, CAN/CANOpen, UART, TCP/IP, USB (2.0), RS-232/422/485, Ethernet/EtherCAT, Petalinux, Yocto, STM32, RM46, MSP430, nRF52    |
+| Robotics & Control       | MATLAB, Simulink, Ansys STK, PID, Kalman Filtering (MEKF), Quaternion Attitude Control, B-dot, FOC, Pure Pursuit, Monte Carlo |
+| Software                 | C, C++, Linux, Python, Rust, CMake, VHDL, Verilog, Git, Bash, ROS2, SQL, SSH, GTest, GFlags, CI/CD, Docker, GDB                 |
 
 ## How to Reach Me
  LinkedIn: [panthdpatel](https://www.linkedin.com/in/panthdpatel)
