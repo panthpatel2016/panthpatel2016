@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Panth Patel
+# Hey, I’m Panth Patel 👋
 
 ## About Me
 I am a Mechatronics Engineering + Astrophysics student at the University of Waterloo in Ontario, Canada. I have previously worked as an Embedded Software Enginereing Intern at Bimotal and Kepler Communications, focusing both in Robotics and Satellite technology. Currently, I am the Team Director for a student design team building a 3U CubeSat for the Canadian Satellite Design Challenge, where we placed 1st place in CSDC-7 (2026)! 
